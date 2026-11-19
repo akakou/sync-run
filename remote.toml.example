@@ -1,0 +1,8 @@
+[ssh]
+host = "compute.example.org"
+user = "ubuntu"
+port = 22
+identity_file = "~/.ssh/id_ed25519"
+
+[remote]
+base_dir = "/home/ubuntu/work"
